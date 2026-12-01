@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
+Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 [![x-cmd/install — firecrawl Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/firecrawl.svg)](https://x-cmd.com/install/firecrawl)
 
@@ -14,15 +14,15 @@ x install firecrawl
 
 ## Code insight
 
-Total: **253,581** lines of code across **819** files in the top 5 languages.
+Total: **256,723** lines of code across **841** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 130,399 | 6,171 | 11,761 | 503 |
-| Python | 39,159 | 1,727 | 6,845 | 198 |
-| Rust | 18,833 | 265 | 1,894 | 49 |
-| Json | 16,734 | 0 | 21 | 29 |
-| Yaml | 13,711 | 125 | 3,040 | 40 |
+| TypeScript | 130,444 | 6,218 | 11,768 | 505 |
+| Python | 39,232 | 1,727 | 6,861 | 199 |
+| Rust | 21,783 | 292 | 2,324 | 68 |
+| Json | 16,737 | 0 | 21 | 29 |
+| Yaml | 13,704 | 126 | 3,040 | 40 |
 
 ## Source
 
@@ -33,26 +33,26 @@ Total: **253,581** lines of code across **819** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.11.0` (2026-06-19)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-01
 
 ## Popularity
 
-- **Stars**: 213,332 · **Forks**: 11,342 · **Open issues**: 1,069 · **Contributors**: 170
+- **Stars**: 214,362 · **Forks**: 11,408 · **Open issues**: 1,072 · **Contributors**: 170
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 2804 · **Open PRs**: 693 · **Closed issues**: 918 · **Open issues**: 151 · **Commits**: 7029
+- **Releases**: 35 · **Merged PRs**: 2813 · **Open PRs**: 705 · **Closed issues**: 918 · **Open issues**: 154 · **Commits**: 7038
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-03 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-05 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-10 | 34 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-04 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-06 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-11 | 34 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for firecrawl lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T11:16:48Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:27:03Z._

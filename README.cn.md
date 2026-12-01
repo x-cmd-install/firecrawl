@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
+Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 [![x-cmd/install — firecrawl Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/firecrawl.svg?lang=zh)](https://x-cmd.com/install/firecrawl)
 
@@ -14,15 +14,15 @@ x install firecrawl
 
 ## 代码洞察
 
-合计: **253,581** 行代码（覆盖前 5 种语言、共 **819** 个文件）。
+合计: **256,723** 行代码（覆盖前 5 种语言、共 **841** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| TypeScript | 130,399 | 6,171 | 11,761 | 503 |
-| Python | 39,159 | 1,727 | 6,845 | 198 |
-| Rust | 18,833 | 265 | 1,894 | 49 |
-| Json | 16,734 | 0 | 21 | 29 |
-| Yaml | 13,711 | 125 | 3,040 | 40 |
+| TypeScript | 130,444 | 6,218 | 11,768 | 505 |
+| Python | 39,232 | 1,727 | 6,861 | 199 |
+| Rust | 21,783 | 292 | 2,324 | 68 |
+| Json | 16,737 | 0 | 21 | 29 |
+| Yaml | 13,704 | 126 | 3,040 | 40 |
 
 ## 源代码
 
@@ -33,26 +33,26 @@ x install firecrawl
 ## 发布
 
 - **最新版本**: `v2.11.0` (2026-06-19)
-- **最近提交**: 2026-11-28
+- **最近提交**: 2026-12-01
 
 ## 流行度
 
-- **Star**: 213,332 · **Fork**: 11,342 · **开放 issue**: 1,069 · **贡献者**: 170
+- **Star**: 214,362 · **Fork**: 11,408 · **开放 issue**: 1,072 · **贡献者**: 170
 
 ## 累计统计
 
-- **发布数**: 35 · **已合并 PR**: 2804 · **开放 PR**: 693 · **已关闭 issue**: 918 · **开放 issue**: 151 · **提交数**: 7029
+- **发布数**: 35 · **已合并 PR**: 2813 · **开放 PR**: 705 · **已关闭 issue**: 918 · **开放 issue**: 154 · **提交数**: 7038
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-03 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-05 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-10 | 34 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-04 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-06 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-11 | 34 | 0 | 0 | 0 | 0 | 0 |
 
 ## 改进这些数据
 
@@ -63,4 +63,4 @@ firecrawl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T11:16:49Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T19:27:05Z._
