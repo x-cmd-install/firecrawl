@@ -2,30 +2,30 @@ about:
   description: "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
   license: AGPL-3.0
   homepage: https://firecrawl.dev
-  head: 6e27121
+  head: dcff969
   archived: false
   latestVersion: "v2.11.0"
   latestRelease: "v2.11.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T22:52:24Z
+  collectedAt: 2026-12-04T01:35:36Z
 timeline:
   created: 2024-04-15
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-03
   lastVersion: 2026-06-19
   lastRelease: 2026-06-19
   lastPrerelease: 
 popularity:
-  star: 215346
-  watcher: 529
-  fork: 11481
+  star: 216275
+  watcher: 531
+  fork: 11538
   release: 35
   contributor: 170
-  pullRequest: 4921
-  issue: 1077
+  pullRequest: 4927
+  issue: 1083
 language:
-  TypeScript: 4554318
+  TypeScript: 4556264
   Python: 1416461
-  Rust: 860388
+  Rust: 860400
   Java: 395761
   PHP: 306630
   Go: 238012
@@ -41,10 +41,10 @@ language:
   Shell: 2874
   Makefile: 2111
   HTML: 259
-totalBytes: 8453078
+totalBytes: 8455036
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 0
     mergedPR: 0
     openPR: 0
@@ -52,7 +52,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 0
     mergedPR: 0
     openPR: 0
@@ -60,7 +60,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 0
     mergedPR: 0
     openPR: 0
@@ -68,7 +68,7 @@ recent:
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 1
     mergedPR: 0
     openPR: 0
@@ -76,7 +76,7 @@ recent:
     openIssue: 0
     commit: 0
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 4
     mergedPR: 0
     openPR: 0
@@ -84,7 +84,7 @@ recent:
     openIssue: 0
     commit: 0
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 34
     mergedPR: 0
     openPR: 0
@@ -93,19 +93,19 @@ recent:
     commit: 0
 total:
   release: 35
-  mergedPR: 2822
-  openPR: 710
+  mergedPR: 2824
+  openPR: 714
   closedIssue: 918
-  openIssue: 159
-  commit: 7047
+  openIssue: 165
+  commit: 7049
 ---
 path: /home/runner/.x-repo/github.com/mendableai/firecrawl
-collectedAt: 2026-12-02T22:52:38Z
+collectedAt: 2026-12-04T01:35:50Z
 loc:
   TypeScript:
-    code: 130679
-    comments: 6219
-    blanks: 11795
+    code: 130730
+    comments: 6220
+    blanks: 11808
     files: 505
   Python:
     code: 39232
@@ -243,9 +243,9 @@ loc:
     blanks: 1
     files: 19
 total:
-  code: 259530
-  comments: 20023
-  blanks: 33257
+  code: 259581
+  comments: 20024
+  blanks: 33270
   files: 1330
 ---
 
