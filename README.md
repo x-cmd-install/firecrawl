@@ -14,12 +14,12 @@ x install firecrawl
 
 ## Code insight
 
-Total: **265,817** lines of code across **859** files in the top 5 languages.
+Total: **266,329** lines of code across **863** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 137,511 | 6,356 | 12,552 | 523 |
-| Python | 39,270 | 1,727 | 6,868 | 199 |
+| TypeScript | 137,951 | 6,351 | 12,594 | 526 |
+| Python | 39,342 | 1,727 | 6,889 | 200 |
 | Rust | 23,282 | 300 | 2,451 | 68 |
 | Json | 16,739 | 0 | 21 | 29 |
 | Yaml | 13,703 | 133 | 3,036 | 40 |
@@ -37,22 +37,22 @@ Total: **265,817** lines of code across **859** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 219,347 · **Forks**: 11,560 · **Open issues**: 1,091 · **Contributors**: 170
+- **Stars**: 219,669 · **Forks**: 11,581 · **Open issues**: 1,093 · **Contributors**: 170
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 2888 · **Open PRs**: 749 · **Closed issues**: 917 · **Open issues**: 174 · **Commits**: 7113
+- **Releases**: 35 · **Merged PRs**: 2889 · **Open PRs**: 749 · **Closed issues**: 917 · **Open issues**: 176 · **Commits**: 7114
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-14 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-16 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-21 | 34 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-15 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-17 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-22 | 34 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for firecrawl lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:25:22Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:25:47Z._
