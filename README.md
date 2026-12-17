@@ -14,15 +14,15 @@ x install firecrawl
 
 ## Code insight
 
-Total: **283,039** lines of code across **882** files in the top 5 languages.
+Total: **287,460** lines of code across **887** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 152,546 | 6,536 | 13,558 | 544 |
-| Python | 40,015 | 1,727 | 6,972 | 201 |
-| Rust | 24,943 | 305 | 2,593 | 68 |
+| TypeScript | 154,718 | 6,563 | 13,752 | 549 |
+| Python | 41,138 | 1,744 | 7,095 | 201 |
+| Rust | 26,069 | 316 | 2,678 | 68 |
 | Json | 16,731 | 0 | 21 | 29 |
-| Yaml | 13,432 | 133 | 3,246 | 40 |
+| Yaml | 13,432 | 135 | 3,246 | 40 |
 
 ## Source
 
@@ -33,26 +33,26 @@ Total: **283,039** lines of code across **882** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.11.0` (2026-06-19)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-17
 
 ## Popularity
 
-- **Stars**: 220,993 · **Forks**: 11,642 · **Open issues**: 1,108 · **Contributors**: 170
+- **Stars**: 221,209 · **Forks**: 11,636 · **Open issues**: 1,109 · **Contributors**: 170
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 2912 · **Open PRs**: 774 · **Closed issues**: 917 · **Open issues**: 191 · **Commits**: 7137
+- **Releases**: 35 · **Merged PRs**: 2924 · **Open PRs**: 778 · **Closed issues**: 918 · **Open issues**: 191 · **Commits**: 7149
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-19 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-21 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-26 | 34 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-17 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-22 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-27 | 34 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for firecrawl lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T16:10:47Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:57:20Z._
