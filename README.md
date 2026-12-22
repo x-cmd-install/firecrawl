@@ -14,11 +14,11 @@ x install firecrawl
 
 ## Code insight
 
-Total: **289,987** lines of code across **891** files in the top 5 languages.
+Total: **290,204** lines of code across **892** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 157,020 | 6,627 | 13,961 | 553 |
+| TypeScript | 157,237 | 6,643 | 13,981 | 554 |
 | Python | 41,196 | 1,746 | 7,102 | 201 |
 | Rust | 26,069 | 316 | 2,678 | 68 |
 | Json | 16,721 | 0 | 21 | 29 |
@@ -33,26 +33,26 @@ Total: **289,987** lines of code across **891** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.11.0` (2026-06-19)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-22
 
 ## Popularity
 
-- **Stars**: 222,427 · **Forks**: 11,704 · **Open issues**: 1,111 · **Contributors**: 170
+- **Stars**: 222,843 · **Forks**: 11,619 · **Open issues**: 1,113 · **Contributors**: 170
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 2938 · **Open PRs**: 851 · **Closed issues**: 918 · **Open issues**: 193 · **Commits**: 7163
+- **Releases**: 35 · **Merged PRs**: 2943 · **Open PRs**: 852 · **Closed issues**: 918 · **Open issues**: 195 · **Commits**: 7168
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-26 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-31 | 32 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-23 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-27 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-01 | 32 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for firecrawl lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:41:06Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:16:59Z._
