@@ -37,22 +37,22 @@ Total: **290,204** lines of code across **892** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 222,843 · **Forks**: 11,619 · **Open issues**: 1,113 · **Contributors**: 170
+- **Stars**: 223,208 · **Forks**: 11,634 · **Open issues**: 1,121 · **Contributors**: 170
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 2943 · **Open PRs**: 852 · **Closed issues**: 918 · **Open issues**: 195 · **Commits**: 7168
+- **Releases**: 35 · **Merged PRs**: 2943 · **Open PRs**: 854 · **Closed issues**: 917 · **Open issues**: 204 · **Commits**: 7168
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-27 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-01 | 32 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-28 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-02 | 32 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for firecrawl lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:16:59Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:45:46Z._
